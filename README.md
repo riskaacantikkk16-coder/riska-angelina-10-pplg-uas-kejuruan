@@ -66,49 +66,49 @@ Berikut merupakan hasil rancangan tampilan aplikasi AKSALUNA:
 
 Menampilkan logo dan nama aplikasi AKSALUNA ketika aplikasi pertama kali dibuka. Terdapat indikator loading sebelum pengguna masuk ke halaman utama.
 
-![Splash Screen](assets/01-splash-screen.webp)
+![Splash Screen](splashscreen.png)
 
 ### 2. Halaman Login
 
 Halaman untuk pengguna masuk ke aplikasi menggunakan email dan password. Tersedia juga menu daftar akun dan lupa password.
 
-![Login](assets/02-login-screen.webp)
+![Login](halamanlogin.png)
 
 ### 3. Halaman Beranda
 
 Menampilkan sapaan kepada pengguna, buku favorit, rekomendasi buku, serta navigasi menuju menu lainnya.
 
-![Beranda](assets/03-home-screen.webp)
+![Beranda](halamanberanda.png)
 
 ### 4. Halaman Buku Favorit
 
 Menampilkan kumpulan buku yang telah disimpan sebagai favorit oleh pengguna. Pada halaman ini, pengguna dapat melihat judul buku dan nama penulis.
 
-![Buku Favorit](assets/04-favorite-books.webp)
+![Buku Favorit](halamanfavorit.png)
 
 ### 5. Halaman Riwayat Peminjaman
 
 Menampilkan informasi buku yang sedang dipinjam, nama penulis, tanggal peminjaman, dan status peminjaman.
 
-![Riwayat Peminjaman](assets/05-borrowing-history.webp)
+![Riwayat Peminjaman](halamanriwayatpeminjaman.png)
 
 ### 6. Halaman Riwayat Pengembalian
 
 Menampilkan daftar buku yang telah dikembalikan oleh anggota. Halaman ini dilengkapi dengan informasi judul buku, nama penulis, tanggal pengembalian, dan status pengembalian yang telah selesai.
 
-![Riwayat Pengembalian](assets/06-return-history.webp)
+![Riwayat Pengembalian](halamanriwayatpengembalian.png)
 
 ### 7. Halaman Profil
 
 Menampilkan informasi pengguna serta beberapa menu pengaturan seperti akun, tampilan, notifikasi, bahasa, privasi dan keamanan, data dan penyimpanan, bantuan, serta tentang aplikasi. Terdapat juga tombol untuk keluar dari akun.
 
-![Profil](assets/07-profile-screen.webp)
+![Profil](halamanprofil.png)
 
 ## 5. Use Case Diagram
 
 Use Case Diagram menggambarkan hubungan antara dua aktor utama dalam sistem perpustakaan mini, yaitu Anggota dan Petugas.
 
-![Use Case Diagram](assets/08-use-case-diagram.webp)
+![Use Case Diagram](usecasepunyariska.png)
 
 ### A. Aktor Anggota
 
