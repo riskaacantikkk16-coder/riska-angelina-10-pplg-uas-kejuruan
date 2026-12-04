@@ -17,7 +17,7 @@ Tujuan dibuatnya aplikasi AKSALUNA adalah:
 - Memudahkan petugas dalam mengelola data perpustakaan.
 - Membantu proses pencatatan dan pemantauan aktivitas perpustakaan.
 
-## 3. Fitur Aplikasi
+## perpustakaa_mini.c
 
 ### A. Fitur Anggota
 
@@ -66,49 +66,49 @@ Berikut merupakan hasil rancangan tampilan aplikasi AKSALUNA:
 
 Menampilkan logo dan nama aplikasi AKSALUNA ketika aplikasi pertama kali dibuka. Terdapat indikator loading sebelum pengguna masuk ke halaman utama.
 
-![Splash Screen](splashscreen.png)
+![Splash Screen](splash%20screen.png)
 
 ### 2. Halaman Login
 
 Halaman untuk pengguna masuk ke aplikasi menggunakan email dan password. Tersedia juga menu daftar akun dan lupa password.
 
-![Login](halamanlogin.png)
+![Login](halaman%20login.png)
 
 ### 3. Halaman Beranda
 
 Menampilkan sapaan kepada pengguna, buku favorit, rekomendasi buku, serta navigasi menuju menu lainnya.
 
-![Beranda](halamanberanda.png)
+![Beranda](halaman%20beranda.png)
 
 ### 4. Halaman Buku Favorit
 
 Menampilkan kumpulan buku yang telah disimpan sebagai favorit oleh pengguna. Pada halaman ini, pengguna dapat melihat judul buku dan nama penulis.
 
-![Buku Favorit](halamanfavorit.png)
+![Buku Favorit](halaman%20favorit.png)
 
 ### 5. Halaman Riwayat Peminjaman
 
 Menampilkan informasi buku yang sedang dipinjam, nama penulis, tanggal peminjaman, dan status peminjaman.
 
-![Riwayat Peminjaman](halamanriwayatpeminjaman.png)
+![Riwayat Peminjaman](halaman%20riwayat%20peminjaman.png)
 
 ### 6. Halaman Riwayat Pengembalian
 
 Menampilkan daftar buku yang telah dikembalikan oleh anggota. Halaman ini dilengkapi dengan informasi judul buku, nama penulis, tanggal pengembalian, dan status pengembalian yang telah selesai.
 
-![Riwayat Pengembalian](halamanriwayatpengembalian.png)
+![Riwayat Pengembalian](halaman%20riwayat%20pengembalian.png)
 
 ### 7. Halaman Profil
 
 Menampilkan informasi pengguna serta beberapa menu pengaturan seperti akun, tampilan, notifikasi, bahasa, privasi dan keamanan, data dan penyimpanan, bantuan, serta tentang aplikasi. Terdapat juga tombol untuk keluar dari akun.
 
-![Profil](halamanprofil.png)
+![Profil](halaman%20profil.png)
 
 ## 5. Use Case Diagram
 
 Use Case Diagram menggambarkan hubungan antara dua aktor utama dalam sistem perpustakaan mini, yaitu Anggota dan Petugas.
 
-![Use Case Diagram](usecasepunyariska.png)
+![Use Case Diagram](usecaseriskentut.pngka)
 
 ### A. Aktor Anggota
 
@@ -183,3 +183,13 @@ Aplikasi AKSALUNA merupakan rancangan sistem perpustakaan mini berbasis mobile y
 ---
 
 **AKSALUNA – Temukan cerita, jelajahi dunia. 📖**
+
+HASIL OUTPUT
+![](output.png)
+![](output%20perpustakaan.png)
+![](output-program%20perpustakaan%20mini.png)
+![](outputkeluar.png)
+![](outputprogramperpustakaan.png)
+![](outputvscodebahasac.png)
+
+
